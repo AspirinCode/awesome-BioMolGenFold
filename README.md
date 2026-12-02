@@ -155,7 +155,9 @@ https://github.com/biolists/folding_tools
 
 
 
-
+* **Co-folding with a Soup of Representations** [2026]  
+Hyosoon Jang, Taewon Kim, Sungsoo Ahn.  
+[arXiv:2609.15552(2026)](https://doi.org/10.48550/arXiv.2609.15552) | [code](https://github.com/hsjang0/soupfold)  
 
 * **Plausible Biomolecular Structure Prediction via Physics-informed Reinforcement Learning** [2026]  
 Tai Dang and Hieu Tran and Long-Hung Pham and Sang T. Truong and Edward A Pham and Jeffrey S. Glenn and Thang Luong.  
