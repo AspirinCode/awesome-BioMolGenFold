@@ -543,6 +543,10 @@ Song Yin, Xuenan Mi, Susanna E. Barrett, Mayuresh G. Gadgil, Douglas A. Mitchell
 
 
 
+
+
+
+
 * **GPT-6 as a Universal Foundation Model for Protein Biology: Beyond Specialized Models** [2026]  
 Masatoshi Uehara1, Edward Zhou1, Joshua Park1, Morgan Griffiths1, Austin Clyde1, Suyash Shringarpure1, Yuan Yuan1, Kevin Rao1, Anton Bushuiev2, Michael Yu2, Kathryn M. Collins3, Jesse Hendricks3, Puwanat Sangkhapreecha3, Lee-Shin Chu3, Sharrol Bachas3, Joy Jiao11.  
 [OpenAI(2026)](https://cdn.openai.com/pdf/gpt-6-a-universal-foundation-model-for-protein-biology.pdf)  
@@ -607,7 +611,9 @@ Kevin Lu, Jannik Brinkmann, Stefan Huber, Aaron Mueller, Yonatan Belinkov, David
 Isaac Ellmen, David Errington, Matthew I.J. Raybould, Charlotte M. Deane.  
 [arXiv:2609.32062(2026)](https://doi.org/10.48550/arXiv.2609.32062) | [Code](https://github.com/oxpig/DLC)  
 
-
+* **Backbone conformational entropy change in helix folding** [2025]  
+Zavrtanik U, Lah J, Hadži S.  
+[Biophysical Journal(2025)](https://doi.org/10.1016/j.bpj.2025.11.2689) | [Code](https://github.com/rubiscoo/DSC_helix_coil)  
 
 
 
