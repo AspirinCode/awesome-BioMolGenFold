@@ -155,6 +155,11 @@ https://github.com/biolists/folding_tools
 
 
 
+
+* **SimpleFold2: Efficient Biomolecular Co-folding with Transformers** [2027]  
+Yuyang Wang, Rohit Dilip, Joshua M. Susskind, Miguel Angel Bautista.  
+[ICLR 2027(2027)](https://doi.org/10.48550/arXiv.2609.15552) | [code](https://github.com/apple-aiml-research/ml-simplefold)  
+
 * **Co-folding with a Soup of Representations** [2026]  
 Hyosoon Jang, Taewon Kim, Sungsoo Ahn.  
 [arXiv:2609.15552(2026)](https://doi.org/10.48550/arXiv.2609.15552) | [code](https://github.com/hsjang0/soupfold)  
