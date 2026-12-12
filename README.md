@@ -550,7 +550,9 @@ Song Yin, Xuenan Mi, Susanna E. Barrett, Mayuresh G. Gadgil, Douglas A. Mitchell
 
 
 
-
+* **SimpleFold2: Efficient Biomolecular Co-folding with Transformers** [2026]  
+Yuyang Wang, Rohit Dilip, Joshua M. Susskind, Miguel Angel Bautista.  
+[arXiv:2612.08478(2026)](https://doi.org/10.48550/arXiv.2612.08478) | [Code](https://github.com/apple-aiml-research/ml-simplefold)  
 
 * **GPT-6 as a Universal Foundation Model for Protein Biology: Beyond Specialized Models** [2026]  
 Masatoshi Uehara1, Edward Zhou1, Joshua Park1, Morgan Griffiths1, Austin Clyde1, Suyash Shringarpure1, Yuan Yuan1, Kevin Rao1, Anton Bushuiev2, Michael Yu2, Kathryn M. Collins3, Jesse Hendricks3, Puwanat Sangkhapreecha3, Lee-Shin Chu3, Sharrol Bachas3, Joy Jiao11.  
