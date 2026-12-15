@@ -78,7 +78,9 @@ Yuxuan Zhang, Chengyue Gong, Jinyuan Sun, Jiaqi Guan, Milong Ren, Song Xue, Hany
 
 
 
-
+* **RNAGenesis: a generative foundation model for functional RNA therapeutics** [2026]  
+Zhang, Z., Jin, R., Chao, L. et al.  
+[Nat Commun (2026)](https://doi.org/10.1038/s41467-026-80093-8) | [code](https://github.com/zaixizhang/RNAGenesis)  
 
 * **De novo design of functional RNAs through higher-order interactions** [2026]  
 Tongwei Yuan, Dong Wang, Xin-Long Chen, Han-Lin Tao, Chen-Chen Zheng Zheng, Xiao-Cong Zhao, Ya-Lan Tan, Xing-Hua Zhang, Zhi-Jie Tan.  
