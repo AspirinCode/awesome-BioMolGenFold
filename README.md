@@ -480,6 +480,9 @@ Yifan Yang, David H Mathews, Sharon Aviran.
 Rintaro Yamauchi, Sho Tsukiyama, Kengo Sato.   
 [bioRxiv(2026)](https://doi.org/10.64898/2026.11.18.767577) | [code](https://github.com/mxfold/mxfold2)  
 
+* **Improved global accuracy in RNA structure prediction with Nucleo** [2026]  
+Chaitanya K. Joshi, Przemyslaw J. Porebski, Youhan Lee, Marwan Zouinkhi, Rishabh Anand, Shihong Max Gao, Zhiheng Yu, Vivian Wu, Theo Viel, Arthur Tsang, Navtej Toor, Nicholas Spellmon, Stephan Saalfeld, Boris Rudolfs, Carla Rodriguez, Stephan Preibisch, Christian Munley, Geoffrey W. Meissner, Adamo Mancino, Emine Kucukbenli, Wipapat Kladwang, Michael Innerberger, Gary Huang, Jason Hingey, Shujun He, Daniel Haack, Ben Fauber, Kieran Didi, Christian Dallago, Rhiju Das.   
+[bioRxiv (2026)](https://doi.org/10.64898/2026.12.07.771142) | [code](https://github.com/RNA-Structure-AI-HHMI/nucleo)  
 
 
 
