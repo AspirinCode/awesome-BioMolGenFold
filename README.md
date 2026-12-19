@@ -550,7 +550,9 @@ Song Yin, Xuenan Mi, Susanna E. Barrett, Mayuresh G. Gadgil, Douglas A. Mitchell
 
 
 
-
+* **Inverse Folding with Assignment Flow Matching** [2026]  
+François Rozet, David Narganes-Carlon, Flaviu Cipcigan.  
+[arXiv:2612.22708(2026)](https://doi.org/10.48550/arXiv.2612.22708)  
 
 * **CHELATE: High-precision structure prediction for metalloproteins** [2026]  
 Yuyang Wang, Rohit Dilip, Joshua M. Susskind, Miguel Angel Bautista.  
