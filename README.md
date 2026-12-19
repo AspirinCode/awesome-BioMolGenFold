@@ -224,7 +224,9 @@ Roland Dunbrack Jr.
 
 
 
-
+* **AlphaFold 3 Prediction Accuracy and Reliability across RNA Structures and Protein–RNA Interfaces** [2026]  
+Iris K. Tennie, Michael Uhl, Jörg K.H. Franke, Rolf Backofen, Frederic Runge.   
+[bioRxiv(2026)](https://doi.org/10.64898/2026.11.02.763690) | [code](https://github.com/automl/RNA-Protein-3D-Structure-Evaluation)  
 
 * **De novo identification of protein domains in cryo-electron tomography maps from AlphaFold2 models** [2026]  
 Lu, Y., Chen, G., Sun, F. et al.   
@@ -483,6 +485,13 @@ Rintaro Yamauchi, Sho Tsukiyama, Kengo Sato.
 * **Improved global accuracy in RNA structure prediction with Nucleo** [2026]  
 Chaitanya K. Joshi, Przemyslaw J. Porebski, Youhan Lee, Marwan Zouinkhi, Rishabh Anand, Shihong Max Gao, Zhiheng Yu, Vivian Wu, Theo Viel, Arthur Tsang, Navtej Toor, Nicholas Spellmon, Stephan Saalfeld, Boris Rudolfs, Carla Rodriguez, Stephan Preibisch, Christian Munley, Geoffrey W. Meissner, Adamo Mancino, Emine Kucukbenli, Wipapat Kladwang, Michael Innerberger, Gary Huang, Jason Hingey, Shujun He, Daniel Haack, Ben Fauber, Kieran Didi, Christian Dallago, Rhiju Das.   
 [bioRxiv (2026)](https://doi.org/10.64898/2026.12.07.771142) | [code](https://github.com/RNA-Structure-AI-HHMI/nucleo)  
+
+* **AlphaFold 3 Prediction Accuracy and Reliability across RNA Structures and Protein–RNA Interfaces** [2026]  
+Iris K. Tennie, Michael Uhl, Jörg K.H. Franke, Rolf Backofen, Frederic Runge.   
+[bioRxiv(2026)](https://doi.org/10.64898/2026.11.02.763690) | [code](https://github.com/automl/RNA-Protein-3D-Structure-Evaluation)  
+
+
+
 
 
 
@@ -758,7 +767,9 @@ Baek, Minkyung, Ryan McHugh, Ivan Anishchenko, Hanlun Jiang, David Baker, and Fr
 
 
 
-
+* **AlphaFold 3 Prediction Accuracy and Reliability across RNA Structures and Protein–RNA Interfaces** [2026]  
+Iris K. Tennie, Michael Uhl, Jörg K.H. Franke, Rolf Backofen, Frederic Runge.   
+[bioRxiv(2026)](https://doi.org/10.64898/2026.11.02.763690) | [code](https://github.com/automl/RNA-Protein-3D-Structure-Evaluation)  
 
 * **OpenComplex: RNA and protein-RNA complex models with high precision** [2022]  
 Jingcheng, Yu and Zhaoming, Chen and Zhaoqun, Li and Mingliang, Zeng and Wenjun, Lin and He, Huang and Qiwei, Ye.   
