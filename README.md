@@ -552,8 +552,12 @@ Song Yin, Xuenan Mi, Susanna E. Barrett, Mayuresh G. Gadgil, Douglas A. Mitchell
 
 
 
-* **SimpleFold2: Efficient Biomolecular Co-folding with Transformers** [2026]  
+* **CHELATE: High-precision structure prediction for metalloproteins** [2026]  
 Yuyang Wang, Rohit Dilip, Joshua M. Susskind, Miguel Angel Bautista.  
+[ChemRxiv.(2026)](https://doi.org/10.26434/chemrxiv.15012407/v1) | [Code](https://github.com/duartegroup/CHELATE)  
+
+* **SimpleFold2: Efficient Biomolecular Co-folding with Transformers** [2026]  
+Mr. Franz Görlich, Mr. Wojtek Treyde, Mr. Christian Nix, et al.  
 [arXiv:2612.08478(2026)](https://doi.org/10.48550/arXiv.2612.08478) | [Code](https://github.com/apple-aiml-research/ml-simplefold)  
 
 * **GPT-6 as a Universal Foundation Model for Protein Biology: Beyond Specialized Models** [2026]  
