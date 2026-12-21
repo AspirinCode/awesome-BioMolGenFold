@@ -490,7 +490,9 @@ Chaitanya K. Joshi, Przemyslaw J. Porebski, Youhan Lee, Marwan Zouinkhi, Rishabh
 Iris K. Tennie, Michael Uhl, Jörg K.H. Franke, Rolf Backofen, Frederic Runge.   
 [bioRxiv(2026)](https://doi.org/10.64898/2026.11.02.763690) | [code](https://github.com/automl/RNA-Protein-3D-Structure-Evaluation)  
 
-
+* **Template-based RNA structure prediction advanced through a blind code competition** [2026]  
+Lee, Y., He, S., Kretsch, R.C. et al.   
+[Nat Methods (2026)](https://doi.org/10.1038/s41592-026-03293-6) | [code](https://github.com/NVIDIA-BioNeMo/RNAPro)  
 
 
 
