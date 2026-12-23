@@ -676,7 +676,9 @@ Ruffolo, Jeffrey A., Lee-Shin Chu, Sai Pooja Mahajan, and Jeffrey J. Gray.
 
 
 
-
+* **Streamlining Covalent Ligand Preparation for Boltz-2 Co-folding** [2026]  
+Emilie Pihan, Maxim Shevelev, Marie Varin de Lapeyrière, et al.   
+[ChemRxiv.(2026)](https://doi.org/10.26434/chemrxiv.15014080/v2) | [Code](https://github.com/iktos/covalent-processing-boltz2)  
 
 * **Structural Agreement Indicates Prediction Accuracy For Protein-Ligand Co-Folding** [2026]  
 J. Henry Broster, Bojana Popovic, Diana Kondinskaia, Charlotte M. Deane, Fergus Imrie.   
