@@ -306,7 +306,9 @@ Patrick Bryant, Frank Noé.
 Grzegorz Chojnowski.  
 [bioRxiv (2025)](https://doi.org/10.1101/2025.01.31.635911) | [code](https://github.com/gchojnowski/gapTrick)  
 
-
+* **Comprehensive atomic-scale 3D viral–host protein interactomes dissect key mechanisms of viral pathogenesis** [2026]  
+Li, L., Guha Roy, P., Liu, Y. et al.  
+[Nat Methods (2026)](https://doi.org/10.1038/s41592-026-03350-0) | [code](https://github.com/haiyuan-yu-lab/3D-Viral-Human)  
 
 
 ### Rosetta
@@ -733,6 +735,13 @@ Kai Ling, Yuanyuan Zhang, Zicong Zhang, Tsukasa Nakamura, Daisuke Kihara.
 * **Efficient and Accurate Zero Shot Generation of Symmetric Protein Complexes** [2026]  
 Rory Gao, Yuanzhou Chen, Prajit Rajkumar, Wei Wang.   
 [arXiv:2611.10424(2026)](https://doi.org/10.48550/arXiv.2611.10424)  
+
+* **Comprehensive atomic-scale 3D viral–host protein interactomes dissect key mechanisms of viral pathogenesis** [2026]  
+Li, L., Guha Roy, P., Liu, Y. et al.  
+[Nat Methods (2026)](https://doi.org/10.1038/s41592-026-03350-0) | [code](https://github.com/haiyuan-yu-lab/3D-Viral-Human)  
+
+
+
 
 
 
